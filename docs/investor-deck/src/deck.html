@@ -91,6 +91,58 @@
   .brk{position:absolute;height:22px;border:3px solid var(--info);border-bottom:none}
   .brl{position:absolute;font-size:30px;color:var(--info);font-weight:700}
   .sep{position:absolute;left:120px;width:1680px;height:1px;background:var(--faint)}
+
+  /* ---- 06〜10（追加） ---- */
+  .src{position:absolute;font-size:22px;line-height:1.5;color:rgba(255,255,255,.62)}
+  .stat{position:absolute;top:300px;width:520px;height:490px;border:2px solid var(--faint);background:var(--panel);padding:40px 44px}
+  .stat .rg{position:absolute;right:28px;top:28px;border:2px solid rgba(255,255,255,.6);color:#fff;font-size:22px;padding:6px 14px}
+  .stat .big{font-family:"Noto Serif CJK JP",serif;font-weight:700;font-size:120px;line-height:1;letter-spacing:-.01em;margin-top:34px}
+  .stat .big small{font-size:56px;margin-left:4px}
+  .stat .lb{margin-top:30px;font-size:30px;font-weight:700;line-height:1.45}
+  .stat .dt{margin-top:14px;font-size:26px;color:var(--sub);line-height:1.5}
+  .stat .src{left:44px;right:36px;bottom:30px}
+  .band{position:absolute;left:120px;width:1680px;border-left:6px solid var(--info);padding:6px 0 6px 28px;font-size:30px;line-height:1.5}
+  .band b{color:var(--info)}
+
+  .mkt{position:absolute;left:120px;width:1680px;height:210px;border-top:1px solid var(--faint)}
+  .mkt .cat{position:absolute;left:0;top:30px;font-size:30px;font-weight:700}
+  .mkt .amt{position:absolute;left:0;top:78px;font-family:"Noto Serif CJK JP",serif;font-weight:700;font-size:76px;line-height:1}
+  .mkt .amt small{font-size:40px;margin-left:6px}
+  .mkt .gr{position:absolute;left:0;top:166px;font-size:24px;color:var(--sub)}
+  .mkt .ecl{position:absolute;left:760px;top:44px;font-size:26px;color:var(--sub)}
+  .mkt .ecv{position:absolute;right:0;top:30px;font-size:48px;font-weight:700;color:var(--info)}
+  .mkt .trk{position:absolute;left:760px;right:0;top:110px;height:28px;background:rgba(255,255,255,.12)}
+  .mkt .fill{position:absolute;left:0;top:0;bottom:0;background:var(--info)}
+  .mkt .ax{position:absolute;left:760px;right:0;top:146px;font-size:22px;color:rgba(255,255,255,.55);display:flex;justify-content:space-between}
+
+  .who3{position:absolute;top:340px;width:520px;height:500px;text-align:center}
+  .who3 svg{display:block;margin:0 auto}
+  .who3 .rl{margin-top:22px;font-size:36px;font-weight:700}
+  .who3 .tg{margin-top:12px;height:34px}
+  .who3 .tg img{height:30px}
+  .who3 .nd{margin:26px auto 0;width:470px;font-size:30px;line-height:1.55;text-align:left;border-top:2px solid var(--faint);padding-top:22px}
+  .hyp{position:absolute;top:84px;right:120px;font-size:26px;border:2px solid var(--money);color:var(--money);padding:6px 16px;font-weight:700}
+
+  .tl-line{position:absolute;left:120px;width:1680px;top:470px;height:3px;background:rgba(255,255,255,.5)}
+  .ev{position:absolute;top:396px;width:400px}
+  .ev .when{font-size:30px;font-weight:700;color:var(--info);height:44px}
+  .ev .dt2{position:absolute;left:0;top:62px;width:26px;height:26px;border-radius:50%;background:#fff}
+  .ev .kd{margin-top:66px;display:inline-block;font-size:22px;font-weight:700;padding:5px 14px;border-radius:999px}
+  .k-money{background:var(--money);color:#3a2e0c}
+  .k-sys{background:var(--info);color:var(--navy)}
+  .k-law{border:2px solid #fff;color:#fff}
+  .ev .tx{margin-top:16px;font-size:30px;font-weight:700;line-height:1.45;width:380px}
+  .ev .sb2{margin-top:10px;font-size:24px;color:var(--sub);line-height:1.5;width:380px}
+
+  .cmp{position:absolute;left:120px;top:330px;width:1680px;border-collapse:collapse;font-size:28px;line-height:1.5}
+  .cmp th{font-size:24px;color:var(--info);font-weight:700;text-align:left;padding:0 28px 14px;border-bottom:2px solid var(--faint)}
+  .cmp td{vertical-align:top;padding:30px 28px;border-bottom:1px solid var(--faint)}
+  .cmp td.biz{width:300px;padding-left:0}
+  .cmp td.biz img{height:46px;display:block}
+  .cmp td.rv{width:640px;color:var(--white)}
+  .cmp td.rv small{display:block;font-size:24px;color:var(--sub);margin-top:8px}
+  .cmp td.us{background:rgba(130,175,255,.12);border-left:3px solid var(--info);font-weight:500}
+  .cmp th.us{border-left:3px solid transparent}
 </style>
 </head>
 <body>
@@ -120,7 +172,7 @@
   </div>
 
   <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
-  <div class="pno">01 / 05</div>
+  <div class="pno">01</div>
 </section>
 
 <!-- ============ 02 AirReach 顧客課題 ============ -->
@@ -147,7 +199,7 @@
   <div class="issue" style="top:702px;border-bottom:1px solid var(--faint)"><div class="n">3</div><div class="t serif">購入先が違う</div><div class="c">自社の売り場ではない購入先へ案内される</div></div>
 
   <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
-  <div class="pno">02 / 05</div>
+  <div class="pno">02</div>
 </section>
 
 <!-- ============ 03 AirReach 解決策 ============ -->
@@ -193,7 +245,7 @@
   <div class="note" style="top:870px">※ 計測や改善提案は他社も提供しています。AirReachは、商品単位の修正案と現場での実行に重点を置きます。<br>※ AIでの表示順位や売上の向上を保証するものではありません。</div>
 
   <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
-  <div class="pno">03 / 05</div>
+  <div class="pno">03</div>
 </section>
 
 <!-- ============ 04 Adctor 取引構造 ============ -->
@@ -235,7 +287,7 @@
   </div>
 
   <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
-  <div class="pno">04 / 05</div>
+  <div class="pno">04</div>
 </section>
 
 <!-- ============ 05 両事業の現在地 ============ -->
@@ -274,7 +326,152 @@
   <div class="note" style="top:908px;left:560px;width:1240px;text-align:right">※ 提案は受注ではありません。受入試験の通過は商用稼働を意味しません。</div>
 
   <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
-  <div class="pno">05 / 05</div>
+  <div class="pno">05</div>
+</section>
+
+
+<!-- ============ 06 市場の変化 ============ -->
+<section class="slide" id="s06">
+  <div class="bar" style="top:300px;height:490px"></div>
+  <div class="kicker"><b>06</b>市場の変化</div>
+  <h1>商品を探す入口に、AIが加わり始めた</h1>
+
+  <div class="stat" style="left:120px">
+    <span class="rg">日本</span>
+    <div class="big">58.8<small>%</small></div>
+    <div class="lb">生成AIを使ったことがある人</div>
+    <div class="dt">2025年度調査。<br>前年度は26.7%</div>
+    <div class="src">出典：総務省「令和8年版 情報通信白書」</div>
+  </div>
+  <div class="stat" style="left:700px">
+    <span class="rg">日本</span>
+    <div class="big">35.1<small>%</small></div>
+    <div class="lb">商品の購入を検討するとき、<br>AIで情報を集めることがある</div>
+    <div class="dt">よくある9.7%＋たまにある25.4%</div>
+    <div class="src">出典：ZETA株式会社の調査（2026年4月、<br>直近3か月のEC利用者981名）</div>
+  </div>
+  <div class="stat" style="left:1280px">
+    <span class="rg">米国</span>
+    <div class="big">+693<small>%</small></div>
+    <div class="lb">小売サイトへの<br>生成AI経由の訪問</div>
+    <div class="dt">2025年11〜12月、前年同期比</div>
+    <div class="src">出典：Adobe Analytics（2026年1月発表）</div>
+  </div>
+
+  <div class="band" style="top:826px">ただし、入口の主役はまだ検索です（ECサイト内検索63.8%、検索エンジン59.4%／同ZETA調査）。<br>AIは、検索のあとの<b>比較・絞り込み</b>から入り始めています。</div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">06</div>
+</section>
+
+<!-- ============ 07 AirReach 対象市場 ============ -->
+<section class="slide" id="s07">
+  <div class="bar" style="top:350px;height:420px"></div>
+  <div class="kicker"><b>07</b>AirReach｜最初に狙う市場</div>
+  <h1>最初に狙う家電・家具の2分野で、<br>国内のEC市場は計5.5兆円</h1>
+
+  <div class="mkt" style="top:350px">
+    <div class="cat">生活家電・AV機器・PC周辺機器等</div>
+    <div class="amt">2兆8,829<small>億円</small></div>
+    <div class="gr">2025年 BtoC-EC市場規模　前年比 +5.05%</div>
+    <div class="ecl">EC化率</div><div class="ecv">43.08%</div>
+    <div class="trk"><div class="fill" style="width:43.08%"></div></div>
+    <div class="ax"><span>0%</span><span>50%</span><span>100%</span></div>
+  </div>
+  <div class="mkt" style="top:560px;border-bottom:1px solid var(--faint)">
+    <div class="cat">生活雑貨・家具・インテリア</div>
+    <div class="amt">2兆6,258<small>億円</small></div>
+    <div class="gr">2025年 BtoC-EC市場規模　前年比 +2.51%</div>
+    <div class="ecl">EC化率</div><div class="ecv">31.73%</div>
+    <div class="trk"><div class="fill" style="width:31.73%"></div></div>
+    <div class="ax"><span>0%</span><span>50%</span><span>100%</span></div>
+  </div>
+
+  <div class="band" style="top:796px">選んだ理由：<b>サイズ・型番・機能など仕様の項目が多く</b>、比べてから買われる商品が多い分野です。</div>
+  <div class="src" style="left:120px;top:868px;width:1680px">出典：経済産業省「令和7年度 電子商取引に関する市場調査」（2026年10月公表）。分野名は同調査の分類です。<br>PC周辺機器・生活雑貨を含むため、AirReachの対象そのものの規模ではありません。</div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">07</div>
+</section>
+
+<!-- ============ 08 顧客ニーズ ============ -->
+<section class="slide" id="s08">
+  <div class="bar" style="top:340px;height:500px"></div>
+  <div class="kicker"><b>08</b>顧客ニーズ</div>
+  <div class="hyp">仮説・検証中</div>
+  <h1>3者とも、AIの中で何が起きているかを<br>確かめにくい</h1>
+
+  <div class="who3" style="left:120px">
+    <svg width="150" height="168" viewBox="0 0 340 380"><circle cx="170" cy="92" r="78" fill="#fff"/><path d="M20 380 V300 C20 232 78 188 150 188 H190 C262 188 320 232 320 300 V380 Z" fill="#fff"/></svg>
+    <div class="rl">EC担当者</div>
+    <div class="tg"><img src="assets/airreach_logo_white.png" alt="AirReach"></div>
+    <div class="nd">AIでの自社商品の紹介を知り、<br><b>直す箇所を商品ごとに</b><br>知りたい</div>
+  </div>
+  <div class="who3" style="left:700px">
+    <svg width="150" height="168" viewBox="0 0 340 380"><circle cx="170" cy="92" r="78" fill="#fff"/><path d="M20 380 V300 C20 232 78 188 150 188 H190 C262 188 320 232 320 300 V380 Z" fill="#fff"/></svg>
+    <div class="rl">データ提供元</div>
+    <div class="tg"><img src="assets/adctor_logo_white.png" alt="Adctor"></div>
+    <div class="nd">どのAIに、どの条件で<br>使われたかを記録し、<br><b>使われた分の対価</b>を受け取りたい</div>
+  </div>
+  <div class="who3" style="left:1280px">
+    <svg width="150" height="168" viewBox="0 0 340 380"><circle cx="170" cy="92" r="78" fill="#fff"/><path d="M20 380 V300 C20 232 78 188 150 188 H190 C262 188 320 232 320 300 V380 Z" fill="#fff"/></svg>
+    <div class="rl">AI事業者</div>
+    <div class="tg"><img src="assets/adctor_logo_white.png" alt="Adctor"></div>
+    <div class="nd"><b>許諾が確認できたデータ</b>を、<br>利用条件がはっきりした<br>形で使いたい</div>
+  </div>
+
+  <div class="band" style="top:874px">確かめ方：AirReachは<b>有償実証（3社に提案済み）</b>、Adctorは<b>初回取引（提供元・買い手 各1社）</b>で検証します。</div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">08</div>
+</section>
+
+<!-- ============ 09 Adctor 市場の動き ============ -->
+<section class="slide" id="s09">
+  <div class="kicker"><b>09</b>Adctor｜市場の動き</div>
+  <div class="legend"><span><span class="pill k-money" style="font-size:22px">契約</span>&nbsp;お金が動いた例</span></div>
+  <h1>AIがデータを使う「条件と対価」を、<br>決める動きが始まった</h1>
+
+  <div class="tl-line"></div>
+  <div class="ev" style="left:120px"><div class="when">2024年2月</div><div class="dt2"></div><span class="kd k-money">契約</span>
+    <div class="tx">GoogleとRedditが<br>データ利用で契約</div><div class="sb2">年約6,000万ドルと報道</div></div>
+  <div class="ev" style="left:560px"><div class="when">2024年5月</div><div class="dt2"></div><span class="kd k-money">契約</span>
+    <div class="tx">OpenAIとNews Corpが<br>複数年のコンテンツ契約</div><div class="sb2">5年で2.5億ドル超と報道</div></div>
+  <div class="ev" style="left:1000px"><div class="when">2025年7月</div><div class="dt2"></div><span class="kd k-sys">仕組み</span>
+    <div class="tx">Cloudflareが<br>「Pay per crawl」を開始</div><div class="sb2">AIのクローラーに、サイト側が<br>利用料を設定できる（限定公開）</div></div>
+  <div class="ev" style="left:1440px"><div class="when">2025年8月</div><div class="dt2"></div><span class="kd k-law">紛争</span>
+    <div class="tx">読売・朝日・日経が<br>Perplexityを提訴</div><div class="sb2">記事の無断利用を主張<br>（東京地裁）</div></div>
+
+  <div class="band" style="top:810px">大手同士の個別契約は進んでいます。一方で、<b>中小の提供元がそのまま使える取引の型</b>はまだ少ない、<br>と当社は見ています。Adctorは、この1対1の取引から始めます。</div>
+  <div class="src" style="left:560px;top:930px;width:1240px;text-align:right">契約金額は報道ベースで、当事者は条件を公表していません。</div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">09</div>
+</section>
+
+<!-- ============ 10 競合と立ち位置 ============ -->
+<section class="slide" id="s10">
+  <div class="kicker"><b>10</b>競合と立ち位置</div>
+  <h1>競合はいる。AirReachは現場での実行まで、<br>Adctorは取引の完走から</h1>
+
+  <table class="cmp">
+    <tr><th></th><th>主な競合（例）</th><th class="us">Trillion Bankの重点</th></tr>
+    <tr>
+      <td class="biz"><img src="assets/airreach_logo_white.png" alt="AirReach"></td>
+      <td class="rv">海外：Profound、Peec AI など<br>国内：SEO会社などのAI検索対策支援<small>AIでの見え方の計測と、改善の提案</small></td>
+      <td class="us">計測・提案に加えて、<br><b>商品単位の修正案</b>と、<br><b>EC担当者による現場での実行</b>まで</td>
+    </tr>
+    <tr>
+      <td class="biz"><img src="assets/adctor_logo_white.png" alt="Adctor"></td>
+      <td class="rv">Cloudflare（Pay per crawl）、<br>TollBit、ProRata など<small>AIによる利用への課金・収益配分</small></td>
+      <td class="us">国内の提供元と買い手の<b>1対1の取引</b>で、<br>利用条件・取得記録・精算を<br>一続きにして<b>完走させる</b></td>
+    </tr>
+  </table>
+
+  <div class="src" style="left:120px;top:800px;width:1680px">競合の内容は、各社の公開情報と報道をもとに当社が整理したものです。海外の専業各社は、2024〜2025年に資金調達を報道されています。</div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">10</div>
 </section>
 
 </body>
