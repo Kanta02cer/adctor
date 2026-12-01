@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Trillion Bank 投資家向け説明</title>
+<style>
+  :root{
+    --navy:#001D86;          /* 自社資料 p.4/19/32 の背景色を採色 */
+    --info:#82AFFF;          /* 情報（ロゴの淡青を基準） */
+    --money:#E6D3A3;         /* お金（淡い金） */
+    --white:#FFFFFF;
+    --sub:rgba(255,255,255,.78);
+    --faint:rgba(255,255,255,.22);
+    --panel:rgba(255,255,255,.06);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#222}
+  .slide{width:1920px;height:1080px;position:relative;overflow:hidden;background:var(--navy);color:var(--white);
+    font-family:"Noto Sans CJK JP","Noto Sans JP",sans-serif;font-weight:400;margin:0 auto 40px}
+  .serif{font-family:"Noto Serif CJK JP","Noto Serif JP",serif;font-weight:700}
+  .kicker{position:absolute;left:120px;top:80px;font-size:28px;font-weight:500;letter-spacing:.06em;color:var(--info)}
+  .kicker b{font-weight:700;margin-right:18px}
+  h1{position:absolute;left:120px;top:128px;margin:0;font-family:"Noto Serif CJK JP",serif;font-weight:700;
+    font-size:68px;line-height:1.32;letter-spacing:.02em}
+  .bar{position:absolute;left:20px;width:4px;background:#fff}
+  .logo{position:absolute;left:120px;bottom:60px;height:56px}
+  .pno{position:absolute;right:120px;bottom:72px;font-size:24px;color:var(--sub);letter-spacing:.1em}
+  .note{position:absolute;left:120px;font-size:24px;line-height:1.6;color:var(--sub)}
+  .abs{position:absolute}
+  .pill{display:inline-block;font-size:24px;font-weight:700;line-height:1;padding:8px 16px;border-radius:999px;letter-spacing:.06em}
+
+  /* ---- 01 ---- */
+  .facts{position:absolute;left:120px;top:350px;display:flex;font-size:30px;color:var(--white)}
+  .facts div{padding:0 36px;border-left:2px solid var(--faint)}
+  .facts div:first-child{padding-left:0;border-left:none}
+  .facts span{color:var(--info);font-size:26px;margin-right:14px;font-weight:500}
+  .card{position:absolute;top:440px;width:800px;height:440px;background:var(--panel);border:2px solid var(--faint);padding:56px 60px}
+  .card .lg{height:64px;display:block}
+  .card .who{margin-top:56px;font-size:40px;font-weight:700}
+  .card .what{margin-top:18px;font-size:32px;line-height:1.5;color:var(--white)}
+  .card .st{position:absolute;left:60px;bottom:56px;font-size:26px;color:var(--sub);display:flex;align-items:center;gap:18px}
+  .st-on{background:var(--info);color:var(--navy);font-size:28px}
+  .st-dev{border:2px solid #fff;color:#fff;font-size:28px;padding:6px 16px}
+
+  /* ---- 02 ---- */
+  .issue{position:absolute;left:760px;width:1040px;height:156px;border-top:1px solid var(--faint)}
+  .issue .n{position:absolute;left:0;top:34px;font-size:28px;color:var(--info);font-weight:700}
+  .issue .t{position:absolute;left:64px;top:16px;font-size:64px;line-height:1.25}
+  .issue .c{position:absolute;left:66px;top:104px;font-size:28px;color:var(--sub)}
+
+  /* ---- 03 ---- */
+  .step{position:absolute;top:310px;width:493px;height:470px;border:2px solid var(--faint);background:var(--panel);padding:40px 40px}
+  .step .no{font-size:28px;color:var(--info);font-weight:700;letter-spacing:.08em}
+  .step .tt{margin-top:8px;font-size:44px;line-height:1.3}
+  .step .bd{margin-top:22px;font-size:28px;line-height:1.55;color:var(--sub)}
+  .chips{margin-top:16px;display:flex;flex-direction:column;gap:12px}
+  .chip{display:inline-block;font-size:28px;font-weight:500;padding:6px 18px;border:2px solid var(--info);color:#fff;width:max-content}
+  .step.focus{border:3px solid var(--info);background:rgba(130,175,255,.14)}
+  .step .tag{position:absolute;right:28px;top:30px;background:var(--info);color:var(--navy)}
+  .bul{margin-top:24px;font-size:32px;line-height:1.5;font-weight:500}
+  .bul div{padding-left:30px;position:relative;margin-bottom:10px}
+  .bul div:before{content:"";position:absolute;left:0;top:19px;width:14px;height:14px;background:var(--info)}
+
+  /* ---- 04 ---- */
+  .node{position:absolute;top:450px;height:330px;border:2px solid var(--faint);background:var(--panel);text-align:center}
+  .node .nm{font-size:38px;font-weight:700;margin-top:92px}
+  .node .sb{font-size:28px;color:var(--sub);margin-top:16px}
+  .core{border:3px solid #fff;background:rgba(255,255,255,.10)}
+  .roles{margin:22px 36px 0;font-size:30px;font-weight:500}
+  .roles div{padding:9px 0;border-top:1px solid var(--faint)}
+  .flab{position:absolute;width:300px;text-align:center;font-size:28px;line-height:1.35}
+  .p-info{background:var(--info);color:var(--navy)}
+  .p-money{background:var(--money);color:#3a2e0c}
+  .legend{position:absolute;right:120px;top:84px;display:flex;gap:40px;font-size:26px;align-items:center}
+  .legend i{display:inline-block;width:56px;height:6px;vertical-align:middle;margin-right:14px}
+  .init{position:absolute;left:120px;top:830px;width:1680px;display:flex;align-items:center;gap:0;font-size:30px}
+  .init .lb{font-size:26px;color:var(--info);font-weight:700;margin-right:36px;letter-spacing:.06em}
+  .init .it{padding:0 32px;border-left:2px solid var(--faint)}
+  .init .it:nth-child(2){border-left:none;padding-left:0}
+
+  /* ---- 05 ---- */
+  .trk-logo{position:absolute;left:120px}
+  .dot{position:absolute;width:44px;height:44px;border-radius:50%;margin-left:-22px}
+  .dot.done{background:#fff}
+  .dot.todo{border:3px dashed #fff}
+  .dl{position:absolute;width:300px;margin-left:-150px;text-align:center}
+  .dl .a{font-size:32px;font-weight:700;line-height:1.3}
+  .dl .s{font-size:26px;margin-top:6px}
+  .s-done{color:var(--info);font-weight:700}
+  .s-todo{color:var(--sub)}
+  .brk{position:absolute;height:22px;border:3px solid var(--info);border-bottom:none}
+  .brl{position:absolute;font-size:30px;color:var(--info);font-weight:700}
+  .sep{position:absolute;left:120px;width:1680px;height:1px;background:var(--faint)}
+</style>
+</head>
+<body>
+
+<!-- ============ 01 会社概要 ============ -->
+<section class="slide" id="s01">
+  <div class="bar" style="top:440px;height:440px"></div>
+  <div class="kicker"><b>01</b>会社概要</div>
+  <h1>AIが使う情報の「正しさ」と「対価」を、<br>2つの事業で扱う</h1>
+  <div class="facts">
+    <div><span>社名</span>株式会社Trillion Bank</div>
+    <div><span>設立</span>2025年12月23日</div>
+    <div><span>代表取締役</span>井上幹太</div>
+  </div>
+
+  <div class="card" style="left:120px">
+    <img class="lg" src="assets/airreach_logo_white.png" alt="AirReach">
+    <div class="who">EC担当向け</div>
+    <div class="what">AIでの商品紹介を測り、商品情報を改善</div>
+    <div class="st">状態<span class="pill st-on">提供中</span></div>
+  </div>
+  <div class="card" style="left:1000px">
+    <img class="lg" src="assets/adctor_logo_white.png" alt="Adctor">
+    <div class="who">データ提供元とAI事業者向け</div>
+    <div class="what">利用条件・取得記録・精算をつなぐ</div>
+    <div class="st">状態<span class="pill st-dev">開発・検証中</span></div>
+  </div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">01 / 05</div>
+</section>
+
+<!-- ============ 02 AirReach 顧客課題 ============ -->
+<section class="slide" id="s02">
+  <div class="bar" style="top:390px;height:470px"></div>
+  <div class="kicker"><b>02</b>AirReach｜顧客の課題</div>
+  <h1>AIの商品紹介で起きる3つのズレ。<br>まずEC担当者が直せる箇所から</h1>
+
+  <!-- 白い人型シルエット（顔・服の情報なし） -->
+  <svg class="abs" style="left:190px;top:400px" width="340" height="380" viewBox="0 0 340 380">
+    <circle cx="170" cy="92" r="78" fill="#fff"/>
+    <path d="M20 380 V300 C20 232 78 188 150 188 H190 C262 188 320 232 320 300 V380 Z" fill="#fff"/>
+  </svg>
+  <div class="abs" style="left:120px;top:806px;width:480px;text-align:center;font-size:34px;font-weight:700;line-height:1.4">家具・生活家電の<br>EC担当者</div>
+
+  <!-- 人物と課題を結ぶ括弧（矢印ではない） -->
+  <svg class="abs" style="left:640px;top:390px" width="60" height="470" viewBox="0 0 60 470">
+    <path d="M50 4 H24 V466 H50" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="3"/>
+    <path d="M0 235 H24" stroke="rgba(255,255,255,.45)" stroke-width="3"/>
+  </svg>
+
+  <div class="issue" style="top:390px"><div class="n">1</div><div class="t serif">候補に出ない</div><div class="c">AIに商品を尋ねても、自社の商品が候補に挙がらない</div></div>
+  <div class="issue" style="top:546px"><div class="n">2</div><div class="t serif">仕様が違う</div><div class="c">サイズや機能が、実際の商品と違う内容で紹介される</div></div>
+  <div class="issue" style="top:702px;border-bottom:1px solid var(--faint)"><div class="n">3</div><div class="t serif">購入先が違う</div><div class="c">自社の売り場ではない購入先へ案内される</div></div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">02 / 05</div>
+</section>
+
+<!-- ============ 03 AirReach 解決策 ============ -->
+<section class="slide" id="s03">
+  <div class="bar" style="top:310px;height:470px"></div>
+  <div class="kicker"><b>03</b>AirReach｜解決策</div>
+  <h1>商品ごとに、測る → 直す → 同じ条件で測り直す</h1>
+
+  <div class="step" style="left:120px">
+    <div class="no">STEP 1</div>
+    <div class="tt serif">測る</div>
+    <div class="bd">3つに分けて確認</div>
+    <div class="chips">
+      <span class="chip">候補に入っているか</span>
+      <span class="chip">仕様は正しいか</span>
+      <span class="chip">購入先は正しいか</span>
+    </div>
+  </div>
+  <div class="step focus" style="left:713px">
+    <span class="pill tag">重点</span>
+    <div class="no">STEP 2</div>
+    <div class="tt serif">商品ページを直す</div>
+    <div class="bul">
+      <div>商品単位の修正案</div>
+      <div>EC担当者が<br>現場で実行</div>
+    </div>
+  </div>
+  <div class="step" style="left:1307px">
+    <div class="no">STEP 3</div>
+    <div class="tt serif">同じ条件で<br>測り直す</div>
+    <div class="bd">STEP 1と同じ条件で測り、<br>修正の前後を比べる</div>
+  </div>
+
+  <!-- 工程の順序を示す矢印のみ -->
+  <svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+    <defs><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#fff"/></marker></defs>
+    <path d="M624 540 H700" stroke="#fff" stroke-width="4" marker-end="url(#aw)"/>
+    <path d="M1217 540 H1294" stroke="#fff" stroke-width="4" marker-end="url(#aw)"/>
+    <path d="M1553 782 V830 H366 V796" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="12 10" marker-end="url(#aw)"/>
+  </svg>
+  <div class="abs" style="left:760px;top:810px;width:400px;text-align:center;font-size:26px;background:var(--navy);color:var(--sub);line-height:40px">結果を比べ、次の修正へ</div>
+
+  <div class="note" style="top:870px">※ 計測や改善提案は他社も提供しています。AirReachは、商品単位の修正案と現場での実行に重点を置きます。<br>※ AIでの表示順位や売上の向上を保証するものではありません。</div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">03 / 05</div>
+</section>
+
+<!-- ============ 04 Adctor 取引構造 ============ -->
+<section class="slide" id="s04">
+  <div class="bar" style="top:450px;height:330px"></div>
+  <div class="kicker"><b>04</b>Adctor｜取引構造（初回の想定）</div>
+  <div class="legend"><span><i style="background:var(--info)"></i>情報の流れ</span><span><i style="background:var(--money)"></i>お金の流れ</span></div>
+  <h1>データは提供元からAI事業者へ。<br>対価は逆向きに、提供元へ分配する</h1>
+
+  <div class="node" style="left:120px;width:360px"><div class="nm">データ提供元</div><div class="sb">1社を想定</div></div>
+  <div class="node core" style="left:800px;width:320px">
+    <img src="assets/adctor_logo_white.png" alt="Adctor" style="height:52px;margin-top:44px">
+    <div class="roles"><div>利用条件</div><div>取得記録</div><div>精算</div></div>
+  </div>
+  <div class="node" style="left:1440px;width:360px"><div class="nm">AI事業者</div><div class="sb">買い手・1社を想定</div></div>
+
+  <svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+    <defs>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#82AFFF"/></marker>
+      <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#E6D3A3"/></marker>
+    </defs>
+    <!-- 情報：左→右（青） -->
+    <path d="M494 570 H786" stroke="#82AFFF" stroke-width="6" marker-end="url(#ab)"/>
+    <path d="M1134 570 H1426" stroke="#82AFFF" stroke-width="6" marker-end="url(#ab)"/>
+    <!-- お金：右→左（淡い金・破線で区別） -->
+    <path d="M1426 664 H1134" stroke="#E6D3A3" stroke-width="6" stroke-dasharray="18 10" marker-end="url(#ag)"/>
+    <path d="M786 664 H494" stroke="#E6D3A3" stroke-width="6" stroke-dasharray="18 10" marker-end="url(#ag)"/>
+  </svg>
+  <div class="flab" style="left:490px;top:462px"><span class="pill p-info">情報</span><br><span style="display:inline-block;margin-top:10px">許諾済みデータ</span></div>
+  <div class="flab" style="left:1130px;top:462px"><span class="pill p-info">情報</span><br><span style="display:inline-block;margin-top:10px">回答の根拠に使う</span></div>
+  <div class="flab" style="left:1130px;top:686px"><span class="pill p-money">お金</span><br><span style="display:inline-block;margin-top:10px">利用料の入金</span></div>
+  <div class="flab" style="left:490px;top:686px"><span class="pill p-money">お金</span><br><span style="display:inline-block;margin-top:10px">提供元への分配</span></div>
+
+  <div class="init">
+    <span class="lb">初回の範囲</span>
+    <span class="it">回答の根拠に使う許諾済みデータ 1種類</span>
+    <span class="it">提供元・買い手 各1社</span>
+    <span class="it">月締め・手動照合</span>
+  </div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">04 / 05</div>
+</section>
+
+<!-- ============ 05 両事業の現在地 ============ -->
+<section class="slide" id="s05">
+  <div class="bar" style="top:400px;height:480px"></div>
+  <div class="kicker"><b>05</b>両事業の現在地と次の検証</div>
+  <h1>AirReachは提案済み、Adctorは受入試験を通過。<br>次は、どちらも実際の入金を確かめる</h1>
+
+  <!-- AirReach track -->
+  <img class="trk-logo" src="assets/airreach_logo_white.png" alt="AirReach" style="top:478px;height:52px">
+  <div class="brk" style="left:900px;width:600px;top:420px"></div>
+  <div class="brl" style="left:900px;top:368px;width:600px;text-align:center">次の検証：受注・着金・継続</div>
+  <svg class="abs" style="left:0;top:0" width="1920" height="1080"><path d="M600 504 H1500" stroke="rgba(255,255,255,.5)" stroke-width="3"/><path d="M600 764 H1200" stroke="rgba(255,255,255,.5)" stroke-width="3"/></svg>
+  <div class="dot done" style="left:600px;top:482px"></div>
+  <div class="dot todo" style="left:900px;top:482px;background:var(--navy)"></div>
+  <div class="dot todo" style="left:1200px;top:482px;background:var(--navy)"></div>
+  <div class="dot todo" style="left:1500px;top:482px;background:var(--navy)"></div>
+  <div class="dl" style="left:600px;top:540px"><div class="a">有償実証の提案<br>3社</div><div class="s s-done">提案済み</div></div>
+  <div class="dl" style="left:900px;top:540px"><div class="a">受注</div><div class="s s-todo">未確認</div></div>
+  <div class="dl" style="left:1200px;top:540px"><div class="a">着金</div><div class="s s-todo">未確認</div></div>
+  <div class="dl" style="left:1500px;top:540px"><div class="a">継続</div><div class="s s-todo">これから</div></div>
+
+  <div class="sep" style="top:676px"></div>
+
+  <!-- Adctor track -->
+  <img class="trk-logo" src="assets/adctor_logo_white.png" alt="Adctor" style="top:738px;height:52px">
+  <div class="brk" style="left:900px;width:300px;top:700px"></div>
+  <div class="brl" style="left:1230px;top:706px">次の検証：初回取引の完走</div>
+  <div class="dot done" style="left:600px;top:742px"></div>
+  <div class="dot todo" style="left:900px;top:742px;background:var(--navy)"></div>
+  <div class="dot todo" style="left:1200px;top:742px;background:var(--navy)"></div>
+  <div class="dl" style="left:600px;top:800px"><div class="a">Stage 2 受入試験</div><div class="s s-done">通過</div></div>
+  <div class="dl" style="left:900px;top:800px"><div class="a">実入金</div><div class="s s-todo">未確認</div></div>
+  <div class="dl" style="left:1200px;top:800px"><div class="a">提供元への分配</div><div class="s s-todo">未確認</div></div>
+
+  <div class="note" style="top:908px;left:560px;width:1240px;text-align:right">※ 提案は受注ではありません。受入試験の通過は商用稼働を意味しません。</div>
+
+  <img class="logo" src="assets/trillionbank_logo_white.png" alt="TRILLION BANK">
+  <div class="pno">05 / 05</div>
+</section>
+
+</body>
+</html>
