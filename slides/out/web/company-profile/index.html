@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>会社案内｜株式会社Trillion Bank</title>
+<meta name="description" content="株式会社Trillion Bankの会社案内です。AI検索で選ばれる企業を増やし、AIに使われた情報を価値へ変える。AirReachとAdctorの2つの事業、企業理念、経営メンバー、会社概要をスライドでご覧いただけます。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="会社案内｜株式会社Trillion Bank">
+<meta property="og:description" content="AIから発信者に、還元をするインフラをつくる。Trillion Bankの会社案内をスライドでご覧いただけます。">
+<meta property="og:image" content="https://trillion-bank.jp/trillionbank/company/profile/og-image.jpg">
+<meta property="og:url" content="https://trillion-bank.jp/trillionbank/company/profile/">
+<link rel="canonical" href="https://trillion-bank.jp/trillionbank/company/profile/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#001D86">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #001D86; --navy-deep: #000F4A; --ink: #161B29; --sub: #5B6478; --rule: #DCE4F2;
+    --brand: #164BFF; --pale: #F3F6FC; --white: #FFFFFF;
+    --radius: 18px; --bar-h: 64px;
+    --sans: "Noto Sans JP", system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", sans-serif;
+    --serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: var(--sans); color: var(--ink); background: var(--pale); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* ページ（通常表示） */
+  .page-head { max-width: 1200px; margin: 0 auto; padding: 40px 16px 20px; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .eyebrow { font-family: var(--serif); color: var(--brand); letter-spacing: .14em; font-size: 13px; margin: 0 0 6px; }
+  .page-head h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(26px, 4vw, 40px); margin: 0; color: var(--navy); line-height: 1.25; }
+  .page-head p { margin: 8px 0 0; color: var(--sub); font-size: 15px; line-height: 1.7; }
+  .head-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn-outline { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--navy); color: var(--navy); text-decoration: none; font-weight: 500; font-size: 14px; background: var(--white); }
+  .btn-outline:hover { background: var(--navy); color: var(--white); }
+  .btn-outline svg { width: 18px; height: 18px; }
+
+  /* ビューア */
+  .viewer { max-width: 1200px; margin: 0 auto; padding: 0 16px 24px; }
+  .frame { position: relative; background: var(--navy-deep); border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 60px -24px rgba(0, 15, 74, .45), 0 2px 6px rgba(0, 15, 74, .12); }
+  .stage { position: relative; aspect-ratio: 16 / 9; width: 100%; background: var(--navy); overflow: hidden; touch-action: pan-y; cursor: pointer; }
+  .stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .38s ease; user-select: none; -webkit-user-drag: none; }
+  .stage img.is-active { opacity: 1; }
+  .progress { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--brand); width: 0; transition: width .3s ease; z-index: 3; }
+
+  .nav-btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 4; width: 52px; height: 52px; border-radius: 50%; border: 0; display: grid; place-items: center; background: rgba(255,255,255,.92); color: var(--navy); cursor: pointer; box-shadow: 0 6px 18px rgba(0,15,74,.28); opacity: 0; transition: opacity .2s ease, transform .2s ease, background .2s; }
+  .nav-btn svg { width: 22px; height: 22px; }
+  .nav-btn.prev { left: 16px; } .nav-btn.next { right: 16px; }
+  .frame:hover .nav-btn, .nav-btn:focus-visible, .touch .nav-btn { opacity: 1; }
+  .nav-btn:hover { background: var(--white); transform: translateY(-50%) scale(1.06); }
+  .nav-btn[disabled] { opacity: 0 !important; pointer-events: none; }
+
+  .bar { height: var(--bar-h); display: flex; align-items: center; gap: 10px; padding: 0 14px; background: var(--navy-deep); color: var(--white); }
+  .icon-btn { width: 44px; height: 44px; border-radius: 12px; border: 0; background: transparent; color: var(--white); display: grid; place-items: center; cursor: pointer; text-decoration: none; transition: background .15s; }
+  .icon-btn:hover, .icon-btn[aria-pressed="true"] { background: rgba(255,255,255,.12); }
+  .icon-btn svg { width: 22px; height: 22px; }
+  .icon-btn[disabled] { opacity: .35; pointer-events: none; }
+  .counter { font-variant-numeric: tabular-nums; font-size: 14px; letter-spacing: .04em; white-space: nowrap; }
+  .counter b { font-weight: 700; font-size: 16px; }
+  .slide-title { flex: 1; min-width: 0; font-size: 14px; color: #C9D5F5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar .spacer { flex: 1; }
+  :focus-visible { outline: 3px solid #8FB0FF; outline-offset: 2px; }
+
+  /* 一覧 */
+  .grid-panel { position: absolute; inset: 0; z-index: 6; background: rgba(0, 10, 50, .94); padding: 22px; overflow-y: auto; display: none; }
+  .grid-panel.open { display: block; }
+  .grid-head { display: flex; justify-content: space-between; align-items: center; color: var(--white); margin-bottom: 16px; font-family: var(--serif); font-size: 18px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+  .thumb { border: 0; padding: 0; background: none; cursor: pointer; text-align: left; color: #C9D5F5; font: inherit; font-size: 12px; }
+  .thumb img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; outline: 2px solid transparent; transition: outline-color .15s, transform .15s; }
+  .thumb:hover img { transform: translateY(-2px); }
+  .thumb[aria-current="true"] img { outline-color: var(--brand); }
+  .thumb span { display: block; margin-top: 6px; }
+
+  /* 全画面 */
+  .viewer.is-fs { position: fixed; inset: 0; z-index: 2147483000; max-width: none; padding: 0; background: #000; display: flex; flex-direction: column; justify-content: center; }
+  .viewer.is-fs .frame { border-radius: 0; box-shadow: none; height: 100%; display: flex; flex-direction: column; background: #000; }
+  .viewer.is-fs .stage { flex: 1; aspect-ratio: auto; height: auto; background: #000; }
+  .viewer.is-fs .bar { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(transparent, rgba(0,0,0,.75)); transition: opacity .3s; }
+  .viewer.is-fs.idle .bar, .viewer.is-fs.idle .nav-btn { opacity: 0; }
+  .viewer.is-fs.idle .stage { cursor: none; }
+  body.fs-lock { overflow: hidden; }
+
+  /* 埋め込み（iframe）表示 */
+  body.embed { background: transparent; }
+  body.embed .page-head, body.embed .transcript, body.embed .page-foot { display: none; }
+  body.embed .viewer { padding: 0; max-width: none; }
+  body.embed .frame { border-radius: 0; box-shadow: none; }
+  body.embed .bar { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(transparent, rgba(0,10,50,.82)); height: 56px; opacity: 0; transition: opacity .25s; }
+  body.embed .frame:hover .bar, body.embed .frame:focus-within .bar, .touch body.embed .bar, body.embed .viewer.is-fs:not(.idle) .bar { opacity: 1; }
+  .mobile-hint { display: none; margin: 10px 2px 0; font-size: 13px; color: var(--sub); }
+  @media (max-width: 640px) { .mobile-hint { display: block; } body.embed .mobile-hint { display: none; } }
+
+  /* 内容（検索・読み上げ用） */
+  .transcript { max-width: 1200px; margin: 8px auto 0; padding: 0 16px 48px; }
+  .transcript details { background: var(--white); border: 1px solid var(--rule); border-radius: 14px; padding: 4px 20px; }
+  .transcript summary { cursor: pointer; padding: 14px 0; font-weight: 500; color: var(--navy); }
+  .transcript ol { margin: 0 0 16px; padding-left: 1.4em; line-height: 1.8; font-size: 14px; color: var(--ink); }
+  .transcript li { margin: 6px 0; } .transcript li b { color: var(--navy); }
+  .page-foot { text-align: center; color: var(--sub); font-size: 12px; padding: 0 16px 32px; }
+
+  @media (max-width: 640px) {
+    .nav-btn { width: 40px; height: 40px; } .nav-btn.prev { left: 8px; } .nav-btn.next { right: 8px; }
+    .slide-title { display: none; } .bar { gap: 4px; padding: 0 8px; }
+    .page-head { padding-top: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .stage img, .progress, .nav-btn { transition: none; } }
+</style>
+</head>
+<body>
+<header class="page-head">
+  <div>
+    <p class="eyebrow">COMPANY PROFILE</p>
+    <h1>会社案内</h1>
+    <p>株式会社Trillion Bankの事業・企業理念・経営メンバー・会社概要をご紹介します。</p>
+  </div>
+  <div class="head-actions">
+    <a class="btn-outline" href="TrillionBank_company_profile.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>PDFをダウンロード
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="viewer" id="viewer" aria-roledescription="スライドショー" aria-label="Trillion Bank 会社案内">
+    <div class="frame">
+      <div class="stage" id="stage"></div>
+      <button class="nav-btn prev" id="prevOverlay" type="button" aria-label="前のスライド">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <button class="nav-btn next" id="nextOverlay" type="button" aria-label="次のスライド">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+      <div class="progress" id="progress" aria-hidden="true"></div>
+      <div class="bar" role="toolbar" aria-label="スライドの操作">
+        <button class="icon-btn" id="prevBtn" type="button" aria-label="前のスライド" title="前へ（←）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div class="counter" aria-hidden="true"><b id="cur">1</b> / <span id="total">1</span></div>
+        <button class="icon-btn" id="nextBtn" type="button" aria-label="次のスライド" title="次へ（→）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+        <div class="slide-title" id="slideTitle"></div>
+        <button class="icon-btn" id="gridBtn" type="button" aria-label="スライド一覧" aria-pressed="false" title="一覧（G）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>
+        </button>
+        <a class="icon-btn" id="pdfBtn" href="TrillionBank_company_profile.pdf" download aria-label="PDFをダウンロード" title="PDFをダウンロード">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+        </a>
+        <button class="icon-btn" id="fsBtn" type="button" aria-label="全画面で表示" aria-pressed="false" title="全画面（F）">
+          <svg id="fsIconOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+          <svg id="fsIconOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3"/></svg>
+        </button>
+      </div>
+      <div class="grid-panel" id="gridPanel" role="dialog" aria-modal="true" aria-label="スライド一覧">
+        <div class="grid-head"><span>スライド一覧</span>
+          <button class="icon-btn" id="gridClose" type="button" aria-label="一覧を閉じる">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </div>
+    <p class="mobile-hint">スマートフォンは横向きにして、全画面ボタンで見ると読みやすくなります。</p>
+    <p class="visually-hidden" id="live" aria-live="polite"></p>
+    <noscript><style>.stage{display:none}.nav-btn,.bar{display:none}</style><div id="noscript-list"><img src="slides/s01.webp" alt="表紙" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s02.webp" alt="私たちについて" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s03.webp" alt="企業理念" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s04.webp" alt="大切にしていること" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s05.webp" alt="2つの事業" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s06.webp" alt="なぜ今、AI検索対策なのか" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s07.webp" alt="AirReach" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s08.webp" alt="AirReachのサービス" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s09.webp" alt="Adctor" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s10.webp" alt="Adctorのしくみ" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s11.webp" alt="課題から選ぶ4つの入口" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s12.webp" alt="経営メンバー" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s13.webp" alt="代表プロフィール" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s14.webp" alt="沿革とメディア掲載" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s15.webp" alt="会社概要" style="width:100%;display:block;margin:0 0 12px">
+<img src="slides/s16.webp" alt="お問い合わせ" style="width:100%;display:block;margin:0 0 12px"></div></noscript>
+  </section>
+
+  <section class="transcript" aria-labelledby="transcript-title">
+    <details>
+      <summary id="transcript-title">スライドの内容を文字で読む</summary>
+      <ol id="transcriptList"><li><b>表紙</b>：株式会社Trillion Bank 会社案内。Measure to Return。AIから発信者に、還元をするインフラをつくる。</li>
+<li><b>私たちについて</b>：AI検索で選ばれる企業を増やし、AIに使われた情報を価値へ変える。Trillion Bankは、AI検索とAIエージェントの時代の情報の流れを測り、記録するテクノロジー企業です。情報を整えて届ける、AIに使われる、対価が還る、の流れをつくります。</li>
+<li><b>企業理念</b>：Purpose 日本で最も大きな幸せをつくる。Vision AI時代の情報流通に、信頼と正当な対価を。Mission AI革命で、トリリオンの課題を担う。</li>
+<li><b>大切にしていること</b>：大切にしていること。01 大きな課題にこそ挑む。02 流行語より、証拠で語る。03 信頼は、設計の中に組み込む。</li>
+<li><b>2つの事業</b>：2つの事業で、ひとつの流れをつくる。Reach &amp; Return。AirReach（AI広告、提供中）：無料診断、AirReach Consulting、AirReach Tools。Adctor（AIの料金所、研究開発・限定実証）：AIに使われる情報を、合意と対価につなげる。</li>
+<li><b>なぜ今、AI検索対策なのか</b>：AIに聞いて選ぶ時代。日本の個人の生成AI利用経験は58.8%（総務省、2025年度）。AIの要約が出るとリンクのクリック率は15%から8%に（Pew Research Center、米国）。商品を調べる最初の手段に生成AIを使う人は31.3%（GMO NIKKO）。企業の担当者の93.5%がAI検索で接点を失うことに危機感（GMO NIKKO）。</li>
+<li><b>AirReach</b>：AirReach。AI検索で企業情報が正しく推薦されるように対策する『AI検索マーケティング』。Start 始めるのは、アドレスを伝えるだけ。Ask わからない言葉は、その場で聞ける。Approve 入れるのは、承認したものだけ。Re-measure 同じ質問で、測り直す。</li>
+<li><b>AirReachのサービス</b>：AIに聞かれたとき、あなたの会社は紹介されていますか。無料AI検索診断：URLを入れるだけ、約30秒。AirReach Consulting：質問づくりから改善・再計測まで一緒に進める、個別見積もり。AirReach Tools：チャットで進めるAI検索対策ツール、月19,800円（税別）から。</li>
+<li><b>Adctor</b>：Adctor。AIによるWebデータ利用に「通行料（データ利用対価）」を徴収できるサービス。情報提供者が条件を登録し、AI事業者が条件に合意して利用料を支払い、Adctorが記録して分配する流れの図。</li>
+<li><b>Adctorのしくみ</b>：Adctorのしくみ。提供元が用途と単価を許諾し、Adctorが条件の範囲を買い手に提供、取得ごとに記録し、請求・入金を受けて提供元へ分配する。許諾は破線、データと記録は細い線、お金は太い線。研究開発・限定実証中で、共同実証のパートナーを募集している。</li>
+<li><b>課題から選ぶ4つの入口</b>：課題から選ぶ4つの入口。01 お店・会社の方：AIに聞かれたとき、うちの会社は紹介されている？（AirReach、提供中）。02 記事・データを持つ方：AIに使われた記事に、記録と対価を残したい（Adctor、研究開発・限定実証）。03 AIをつくる会社の方：権利のはっきりした日本語データを、安心して使いたい（Adctor、共同実証）。04 制作・広告会社の方：お客様のAI検索対策を、一緒に提案したい（AirReach、パートナー）。</li>
+<li><b>経営メンバー</b>：経営メンバー。取締役：CEO 井上 幹太（CEO・創業者／代表取締役社長）、CSO 芳賀 翔大（CSO／取締役 兼 営業統括室長）、COO 平川 凛乃丞（COO・共同創業者／取締役副社長 兼 事業推進室長）。執行役員・メンバー：一瀬 光希（執行役員 兼 社長室上席マネージャー）、増山 とみき（CTO／情報システム管理室長）、William Asai（CAIO／AI事業領域最高責任者）、山根 たいち（CTO室上席マネージャー）。</li>
+<li><b>代表プロフィール</b>：CEO・代表取締役社長 井上 幹太。14歳でWeb開発の受託を開始。2025年にTrillion Bankを設立。ソフトバンクアカデミア17期。現在は経営と事業戦略を統括し、AirReachとAdctorを推進。</li>
+<li><b>沿革とメディア掲載</b>：沿革：2021.10 ウェブライター事業を創業。2023.12 金融教育事業を立ち上げ、経済産業省主催J-StarXに採択。2025.12 Regalis Japan Group株式会社を創業。2026.7 株式会社Trillion Bankに商号を変更。2026.11 AirReachを正式リリース。メディア掲載：令和の虎 CHANNEL（人財版）、令和の虎 CHANNEL（受験生版）、Nontitle Season 6、SBI証券ビジネスドライブ。</li>
+<li><b>会社概要</b>：会社概要。株式会社Trillion Bank。設立2025年12月23日。代表取締役社長 井上 幹太。資本金10,504,000円。事業内容：AI検索対策サービスAirReachの提供、AIによる情報利用の記録と対価の精算に関する研究開発（Adctor）。本社：東京都千代田区麹町6丁目2番1号 麹町サイトビル6階 ROOMZ。第二オフィス：東京都千代田区麹町5丁目3番地6 B1。URL https://trillion-bank.jp/</li>
+<li><b>お問い合わせ</b>：お問い合わせ。AI時代の情報の流れを、一緒につくりませんか。無料AI検索診断：URLを入れるだけ、約30秒で分かる（trillion-bank.jp/#diagnose）。商談を予約：AI検索での見え方の確認から、AirReachの導入、Adctorの共同実証まで（trillion-bank.jp/trillionbank/meeting/）。お問い合わせ（trillion-bank.jp/trillionbank/contact/）。</li></ol>
+    </details>
+  </section>
+</main>
+<footer class="page-foot">© Trillion Bank Inc.</footer>
+
+<script>
+(() => {
+  const SLIDES = [{"title": "表紙", "alt": "株式会社Trillion Bank 会社案内。Measure to Return。AIから発信者に、還元をするインフラをつくる。", "src": "slides/s01.webp", "thumb": "thumbs/s01.webp"}, {"title": "私たちについて", "alt": "AI検索で選ばれる企業を増やし、AIに使われた情報を価値へ変える。Trillion Bankは、AI検索とAIエージェントの時代の情報の流れを測り、記録するテクノロジー企業です。情報を整えて届ける、AIに使われる、対価が還る、の流れをつくります。", "src": "slides/s02.webp", "thumb": "thumbs/s02.webp"}, {"title": "企業理念", "alt": "Purpose 日本で最も大きな幸せをつくる。Vision AI時代の情報流通に、信頼と正当な対価を。Mission AI革命で、トリリオンの課題を担う。", "src": "slides/s03.webp", "thumb": "thumbs/s03.webp"}, {"title": "大切にしていること", "alt": "大切にしていること。01 大きな課題にこそ挑む。02 流行語より、証拠で語る。03 信頼は、設計の中に組み込む。", "src": "slides/s04.webp", "thumb": "thumbs/s04.webp"}, {"title": "2つの事業", "alt": "2つの事業で、ひとつの流れをつくる。Reach & Return。AirReach（AI広告、提供中）：無料診断、AirReach Consulting、AirReach Tools。Adctor（AIの料金所、研究開発・限定実証）：AIに使われる情報を、合意と対価につなげる。", "src": "slides/s05.webp", "thumb": "thumbs/s05.webp"}, {"title": "なぜ今、AI検索対策なのか", "alt": "AIに聞いて選ぶ時代。日本の個人の生成AI利用経験は58.8%（総務省、2025年度）。AIの要約が出るとリンクのクリック率は15%から8%に（Pew Research Center、米国）。商品を調べる最初の手段に生成AIを使う人は31.3%（GMO NIKKO）。企業の担当者の93.5%がAI検索で接点を失うことに危機感（GMO NIKKO）。", "src": "slides/s06.webp", "thumb": "thumbs/s06.webp"}, {"title": "AirReach", "alt": "AirReach。AI検索で企業情報が正しく推薦されるように対策する『AI検索マーケティング』。Start 始めるのは、アドレスを伝えるだけ。Ask わからない言葉は、その場で聞ける。Approve 入れるのは、承認したものだけ。Re-measure 同じ質問で、測り直す。", "src": "slides/s07.webp", "thumb": "thumbs/s07.webp"}, {"title": "AirReachのサービス", "alt": "AIに聞かれたとき、あなたの会社は紹介されていますか。無料AI検索診断：URLを入れるだけ、約30秒。AirReach Consulting：質問づくりから改善・再計測まで一緒に進める、個別見積もり。AirReach Tools：チャットで進めるAI検索対策ツール、月19,800円（税別）から。", "src": "slides/s08.webp", "thumb": "thumbs/s08.webp"}, {"title": "Adctor", "alt": "Adctor。AIによるWebデータ利用に「通行料（データ利用対価）」を徴収できるサービス。情報提供者が条件を登録し、AI事業者が条件に合意して利用料を支払い、Adctorが記録して分配する流れの図。", "src": "slides/s09.webp", "thumb": "thumbs/s09.webp"}, {"title": "Adctorのしくみ", "alt": "Adctorのしくみ。提供元が用途と単価を許諾し、Adctorが条件の範囲を買い手に提供、取得ごとに記録し、請求・入金を受けて提供元へ分配する。許諾は破線、データと記録は細い線、お金は太い線。研究開発・限定実証中で、共同実証のパートナーを募集している。", "src": "slides/s10.webp", "thumb": "thumbs/s10.webp"}, {"title": "課題から選ぶ4つの入口", "alt": "課題から選ぶ4つの入口。01 お店・会社の方：AIに聞かれたとき、うちの会社は紹介されている？（AirReach、提供中）。02 記事・データを持つ方：AIに使われた記事に、記録と対価を残したい（Adctor、研究開発・限定実証）。03 AIをつくる会社の方：権利のはっきりした日本語データを、安心して使いたい（Adctor、共同実証）。04 制作・広告会社の方：お客様のAI検索対策を、一緒に提案したい（AirReach、パートナー）。", "src": "slides/s11.webp", "thumb": "thumbs/s11.webp"}, {"title": "経営メンバー", "alt": "経営メンバー。取締役：CEO 井上 幹太（CEO・創業者／代表取締役社長）、CSO 芳賀 翔大（CSO／取締役 兼 営業統括室長）、COO 平川 凛乃丞（COO・共同創業者／取締役副社長 兼 事業推進室長）。執行役員・メンバー：一瀬 光希（執行役員 兼 社長室上席マネージャー）、増山 とみき（CTO／情報システム管理室長）、William Asai（CAIO／AI事業領域最高責任者）、山根 たいち（CTO室上席マネージャー）。", "src": "slides/s12.webp", "thumb": "thumbs/s12.webp"}, {"title": "代表プロフィール", "alt": "CEO・代表取締役社長 井上 幹太。14歳でWeb開発の受託を開始。2025年にTrillion Bankを設立。ソフトバンクアカデミア17期。現在は経営と事業戦略を統括し、AirReachとAdctorを推進。", "src": "slides/s13.webp", "thumb": "thumbs/s13.webp"}, {"title": "沿革とメディア掲載", "alt": "沿革：2021.10 ウェブライター事業を創業。2023.12 金融教育事業を立ち上げ、経済産業省主催J-StarXに採択。2025.12 Regalis Japan Group株式会社を創業。2026.7 株式会社Trillion Bankに商号を変更。2026.11 AirReachを正式リリース。メディア掲載：令和の虎 CHANNEL（人財版）、令和の虎 CHANNEL（受験生版）、Nontitle Season 6、SBI証券ビジネスドライブ。", "src": "slides/s14.webp", "thumb": "thumbs/s14.webp"}, {"title": "会社概要", "alt": "会社概要。株式会社Trillion Bank。設立2025年12月23日。代表取締役社長 井上 幹太。資本金10,504,000円。事業内容：AI検索対策サービスAirReachの提供、AIによる情報利用の記録と対価の精算に関する研究開発（Adctor）。本社：東京都千代田区麹町6丁目2番1号 麹町サイトビル6階 ROOMZ。第二オフィス：東京都千代田区麹町5丁目3番地6 B1。URL https://trillion-bank.jp/", "src": "slides/s15.webp", "thumb": "thumbs/s15.webp"}, {"title": "お問い合わせ", "alt": "お問い合わせ。AI時代の情報の流れを、一緒につくりませんか。無料AI検索診断：URLを入れるだけ、約30秒で分かる（trillion-bank.jp/#diagnose）。商談を予約：AI検索での見え方の確認から、AirReachの導入、Adctorの共同実証まで（trillion-bank.jp/trillionbank/meeting/）。お問い合わせ（trillion-bank.jp/trillionbank/contact/）。", "src": "slides/s16.webp", "thumb": "thumbs/s16.webp"}];
+  const params = new URLSearchParams(location.search);
+  if (params.get("embed") === "1") document.body.classList.add("embed");
+  if (matchMedia("(hover: none)").matches) document.documentElement.classList.add("touch");
+
+  const $ = (id) => document.getElementById(id);
+  const viewer = $("viewer"), stage = $("stage"), grid = $("grid"), gridPanel = $("gridPanel");
+  const n = SLIDES.length;
+  $("total").textContent = n;
+
+  // スライド画像（近いものから順に読み込む）
+  const imgs = SLIDES.map((sl, i) => {
+    const img = document.createElement("img");
+    img.alt = `スライド${i + 1}：${sl.title}。${sl.alt}`;
+    img.decoding = "async";
+    img.dataset.src = sl.src;
+    img.draggable = false;
+    stage.appendChild(img);
+    return img;
+  });
+  const load = (i) => { const img = imgs[i]; if (img && !img.src) img.src = img.dataset.src; };
+
+  // 一覧と文字の内容
+  SLIDES.forEach((sl, i) => {
+    const b = document.createElement("button");
+    b.className = "thumb"; b.type = "button";
+    b.innerHTML = `<img src="${sl.thumb}" alt="" loading="lazy"><span>${String(i + 1).padStart(2, "0")}　${sl.title}</span>`;
+    b.addEventListener("click", () => { go(i); closeGrid(); });
+    grid.appendChild(b);
+  });
+
+  let cur = 0;
+  function go(i, { replace = false } = {}) {
+    i = Math.max(0, Math.min(n - 1, i));
+    imgs[cur].classList.remove("is-active");
+    cur = i;
+    load(i); load(i + 1); load(i - 1); load(i + 2);
+    imgs[i].classList.add("is-active");
+    $("cur").textContent = i + 1;
+    $("slideTitle").textContent = SLIDES[i].title;
+    $("progress").style.width = `${((i + 1) / n) * 100}%`;
+    $("prevBtn").disabled = $("prevOverlay").disabled = i === 0;
+    $("nextBtn").disabled = $("nextOverlay").disabled = i === n - 1;
+    grid.querySelectorAll(".thumb").forEach((t, k) => t.setAttribute("aria-current", k === i ? "true" : "false"));
+    $("live").textContent = `スライド ${i + 1} / ${n}：${SLIDES[i].title}`;
+    const hash = `#${i + 1}`;
+    if (location.hash !== hash) history.replaceState(null, "", hash); // 履歴を増やさない（埋め込み時に親ページの「戻る」を邪魔しない）
+  }
+  const next = () => go(cur + 1), prev = () => go(cur - 1);
+
+  $("prevBtn").addEventListener("click", prev); $("nextBtn").addEventListener("click", next);
+  $("prevOverlay").addEventListener("click", (e) => { e.stopPropagation(); prev(); });
+  $("nextOverlay").addEventListener("click", (e) => { e.stopPropagation(); next(); });
+
+  // スライドを押すと送る（右側で次へ、左側で前へ）
+  stage.addEventListener("click", (e) => {
+    if (swiped) return;
+    const r = stage.getBoundingClientRect();
+    (e.clientX - r.left) < r.width * 0.35 ? prev() : next();
+  });
+
+  // スワイプ
+  let sx = 0, sy = 0, swiped = false;
+  stage.addEventListener("pointerdown", (e) => { sx = e.clientX; sy = e.clientY; swiped = false; });
+  stage.addEventListener("pointerup", (e) => {
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) { swiped = true; dx < 0 ? next() : prev(); setTimeout(() => (swiped = false), 0); }
+  });
+
+  // 一覧
+  function openGrid() { gridPanel.classList.add("open"); $("gridBtn").setAttribute("aria-pressed", "true"); grid.children[cur]?.focus(); }
+  function closeGrid() { gridPanel.classList.remove("open"); $("gridBtn").setAttribute("aria-pressed", "false"); }
+  $("gridBtn").addEventListener("click", () => (gridPanel.classList.contains("open") ? closeGrid() : openGrid()));
+  $("gridClose").addEventListener("click", closeGrid);
+
+  // 全画面（使えない端末では画面いっぱいの表示に切り替える）
+  const canFs = !!(viewer.requestFullscreen || viewer.webkitRequestFullscreen);
+  const isFs = () => viewer.classList.contains("is-fs");
+  function setFsUI(on) {
+    viewer.classList.toggle("is-fs", on);
+    document.body.classList.toggle("fs-lock", on);
+    $("fsBtn").setAttribute("aria-pressed", on ? "true" : "false");
+    $("fsBtn").setAttribute("aria-label", on ? "全画面を終了" : "全画面で表示");
+    $("fsIconOn").hidden = on; $("fsIconOff").hidden = !on;
+    if (on) poke(); else viewer.classList.remove("idle");
+  }
+  async function toggleFs() {
+    if (!isFs()) {
+      setFsUI(true);
+      try { if (viewer.requestFullscreen) await viewer.requestFullscreen(); else if (viewer.webkitRequestFullscreen) viewer.webkitRequestFullscreen(); } catch (_) { /* 画面いっぱいの表示で続ける */ }
+    } else {
+      if (document.fullscreenElement || document.webkitFullscreenElement) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); }
+      setFsUI(false);
+    }
+  }
+  $("fsBtn").addEventListener("click", toggleFs);
+  const onFsChange = () => { const el = document.fullscreenElement || document.webkitFullscreenElement; if (!el && isFs() && canFs) setFsUI(false); };
+  document.addEventListener("fullscreenchange", onFsChange);
+  document.addEventListener("webkitfullscreenchange", onFsChange);
+
+  // 全画面中は、操作がないと操作ボタンを隠す
+  let idleTimer;
+  function poke() { viewer.classList.remove("idle"); clearTimeout(idleTimer); if (isFs()) idleTimer = setTimeout(() => viewer.classList.add("idle"), 2500); }
+  viewer.addEventListener("pointermove", poke);
+
+  // キーボード
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("input, textarea")) return;
+    const k = e.key;
+    if (gridPanel.classList.contains("open")) { if (k === "Escape") { closeGrid(); e.preventDefault(); } return; }
+    if (["ArrowRight", "PageDown", " "].includes(k)) { next(); e.preventDefault(); }
+    else if (["ArrowLeft", "PageUp"].includes(k)) { prev(); e.preventDefault(); }
+    else if (k === "Home") { go(0); e.preventDefault(); }
+    else if (k === "End") { go(n - 1); e.preventDefault(); }
+    else if (k === "f" || k === "F") { toggleFs(); }
+    else if (k === "g" || k === "G") { openGrid(); }
+    else if (k === "Escape" && isFs()) { toggleFs(); }
+    poke();
+  });
+
+  // URL の #番号 でページを開く
+  const fromHash = () => { const m = location.hash.match(/^#(\d+)$/); return m ? parseInt(m[1], 10) - 1 : 0; };
+  window.addEventListener("hashchange", () => { const i = fromHash(); if (i !== cur) go(i); });
+  go(fromHash(), { replace: true });
+})();
+</script>
+</body>
+</html>

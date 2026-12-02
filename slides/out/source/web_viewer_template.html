@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>会社案内｜株式会社Trillion Bank</title>
+<meta name="description" content="株式会社Trillion Bankの会社案内です。AI検索で選ばれる企業を増やし、AIに使われた情報を価値へ変える。AirReachとAdctorの2つの事業、企業理念、経営メンバー、会社概要をスライドでご覧いただけます。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="会社案内｜株式会社Trillion Bank">
+<meta property="og:description" content="AIから発信者に、還元をするインフラをつくる。Trillion Bankの会社案内をスライドでご覧いただけます。">
+<meta property="og:image" content="__BASE__og-image.jpg">
+<meta property="og:url" content="__BASE__">
+<link rel="canonical" href="__BASE__">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#001D86">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #001D86; --navy-deep: #000F4A; --ink: #161B29; --sub: #5B6478; --rule: #DCE4F2;
+    --brand: #164BFF; --pale: #F3F6FC; --white: #FFFFFF;
+    --radius: 18px; --bar-h: 64px;
+    --sans: "Noto Sans JP", system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", sans-serif;
+    --serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: var(--sans); color: var(--ink); background: var(--pale); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* ページ（通常表示） */
+  .page-head { max-width: 1200px; margin: 0 auto; padding: 40px 16px 20px; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .eyebrow { font-family: var(--serif); color: var(--brand); letter-spacing: .14em; font-size: 13px; margin: 0 0 6px; }
+  .page-head h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(26px, 4vw, 40px); margin: 0; color: var(--navy); line-height: 1.25; }
+  .page-head p { margin: 8px 0 0; color: var(--sub); font-size: 15px; line-height: 1.7; }
+  .head-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn-outline { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--navy); color: var(--navy); text-decoration: none; font-weight: 500; font-size: 14px; background: var(--white); }
+  .btn-outline:hover { background: var(--navy); color: var(--white); }
+  .btn-outline svg { width: 18px; height: 18px; }
+
+  /* ビューア */
+  .viewer { max-width: 1200px; margin: 0 auto; padding: 0 16px 24px; }
+  .frame { position: relative; background: var(--navy-deep); border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 60px -24px rgba(0, 15, 74, .45), 0 2px 6px rgba(0, 15, 74, .12); }
+  .stage { position: relative; aspect-ratio: 16 / 9; width: 100%; background: var(--navy); overflow: hidden; touch-action: pan-y; cursor: pointer; }
+  .stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .38s ease; user-select: none; -webkit-user-drag: none; }
+  .stage img.is-active { opacity: 1; }
+  .progress { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--brand); width: 0; transition: width .3s ease; z-index: 3; }
+
+  .nav-btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 4; width: 52px; height: 52px; border-radius: 50%; border: 0; display: grid; place-items: center; background: rgba(255,255,255,.92); color: var(--navy); cursor: pointer; box-shadow: 0 6px 18px rgba(0,15,74,.28); opacity: 0; transition: opacity .2s ease, transform .2s ease, background .2s; }
+  .nav-btn svg { width: 22px; height: 22px; }
+  .nav-btn.prev { left: 16px; } .nav-btn.next { right: 16px; }
+  .frame:hover .nav-btn, .nav-btn:focus-visible, .touch .nav-btn { opacity: 1; }
+  .nav-btn:hover { background: var(--white); transform: translateY(-50%) scale(1.06); }
+  .nav-btn[disabled] { opacity: 0 !important; pointer-events: none; }
+
+  .bar { height: var(--bar-h); display: flex; align-items: center; gap: 10px; padding: 0 14px; background: var(--navy-deep); color: var(--white); }
+  .icon-btn { width: 44px; height: 44px; border-radius: 12px; border: 0; background: transparent; color: var(--white); display: grid; place-items: center; cursor: pointer; text-decoration: none; transition: background .15s; }
+  .icon-btn:hover, .icon-btn[aria-pressed="true"] { background: rgba(255,255,255,.12); }
+  .icon-btn svg { width: 22px; height: 22px; }
+  .icon-btn[disabled] { opacity: .35; pointer-events: none; }
+  .counter { font-variant-numeric: tabular-nums; font-size: 14px; letter-spacing: .04em; white-space: nowrap; }
+  .counter b { font-weight: 700; font-size: 16px; }
+  .slide-title { flex: 1; min-width: 0; font-size: 14px; color: #C9D5F5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar .spacer { flex: 1; }
+  :focus-visible { outline: 3px solid #8FB0FF; outline-offset: 2px; }
+
+  /* 一覧 */
+  .grid-panel { position: absolute; inset: 0; z-index: 6; background: rgba(0, 10, 50, .94); padding: 22px; overflow-y: auto; display: none; }
+  .grid-panel.open { display: block; }
+  .grid-head { display: flex; justify-content: space-between; align-items: center; color: var(--white); margin-bottom: 16px; font-family: var(--serif); font-size: 18px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+  .thumb { border: 0; padding: 0; background: none; cursor: pointer; text-align: left; color: #C9D5F5; font: inherit; font-size: 12px; }
+  .thumb img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; outline: 2px solid transparent; transition: outline-color .15s, transform .15s; }
+  .thumb:hover img { transform: translateY(-2px); }
+  .thumb[aria-current="true"] img { outline-color: var(--brand); }
+  .thumb span { display: block; margin-top: 6px; }
+
+  /* 全画面 */
+  .viewer.is-fs { position: fixed; inset: 0; z-index: 2147483000; max-width: none; padding: 0; background: #000; display: flex; flex-direction: column; justify-content: center; }
+  .viewer.is-fs .frame { border-radius: 0; box-shadow: none; height: 100%; display: flex; flex-direction: column; background: #000; }
+  .viewer.is-fs .stage { flex: 1; aspect-ratio: auto; height: auto; background: #000; }
+  .viewer.is-fs .bar { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(transparent, rgba(0,0,0,.75)); transition: opacity .3s; }
+  .viewer.is-fs.idle .bar, .viewer.is-fs.idle .nav-btn { opacity: 0; }
+  .viewer.is-fs.idle .stage { cursor: none; }
+  body.fs-lock { overflow: hidden; }
+
+  /* 埋め込み（iframe）表示 */
+  body.embed { background: transparent; }
+  body.embed .page-head, body.embed .transcript, body.embed .page-foot { display: none; }
+  body.embed .viewer { padding: 0; max-width: none; }
+  body.embed .frame { border-radius: 0; box-shadow: none; }
+  body.embed .bar { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(transparent, rgba(0,10,50,.82)); height: 56px; opacity: 0; transition: opacity .25s; }
+  body.embed .frame:hover .bar, body.embed .frame:focus-within .bar, .touch body.embed .bar, body.embed .viewer.is-fs:not(.idle) .bar { opacity: 1; }
+  .mobile-hint { display: none; margin: 10px 2px 0; font-size: 13px; color: var(--sub); }
+  @media (max-width: 640px) { .mobile-hint { display: block; } body.embed .mobile-hint { display: none; } }
+
+  /* 内容（検索・読み上げ用） */
+  .transcript { max-width: 1200px; margin: 8px auto 0; padding: 0 16px 48px; }
+  .transcript details { background: var(--white); border: 1px solid var(--rule); border-radius: 14px; padding: 4px 20px; }
+  .transcript summary { cursor: pointer; padding: 14px 0; font-weight: 500; color: var(--navy); }
+  .transcript ol { margin: 0 0 16px; padding-left: 1.4em; line-height: 1.8; font-size: 14px; color: var(--ink); }
+  .transcript li { margin: 6px 0; } .transcript li b { color: var(--navy); }
+  .page-foot { text-align: center; color: var(--sub); font-size: 12px; padding: 0 16px 32px; }
+
+  @media (max-width: 640px) {
+    .nav-btn { width: 40px; height: 40px; } .nav-btn.prev { left: 8px; } .nav-btn.next { right: 8px; }
+    .slide-title { display: none; } .bar { gap: 4px; padding: 0 8px; }
+    .page-head { padding-top: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .stage img, .progress, .nav-btn { transition: none; } }
+</style>
+</head>
+<body>
+<header class="page-head">
+  <div>
+    <p class="eyebrow">COMPANY PROFILE</p>
+    <h1>会社案内</h1>
+    <p>株式会社Trillion Bankの事業・企業理念・経営メンバー・会社概要をご紹介します。</p>
+  </div>
+  <div class="head-actions">
+    <a class="btn-outline" href="TrillionBank_company_profile.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>PDFをダウンロード
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="viewer" id="viewer" aria-roledescription="スライドショー" aria-label="Trillion Bank 会社案内">
+    <div class="frame">
+      <div class="stage" id="stage"></div>
+      <button class="nav-btn prev" id="prevOverlay" type="button" aria-label="前のスライド">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <button class="nav-btn next" id="nextOverlay" type="button" aria-label="次のスライド">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+      <div class="progress" id="progress" aria-hidden="true"></div>
+      <div class="bar" role="toolbar" aria-label="スライドの操作">
+        <button class="icon-btn" id="prevBtn" type="button" aria-label="前のスライド" title="前へ（←）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div class="counter" aria-hidden="true"><b id="cur">1</b> / <span id="total">1</span></div>
+        <button class="icon-btn" id="nextBtn" type="button" aria-label="次のスライド" title="次へ（→）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+        <div class="slide-title" id="slideTitle"></div>
+        <button class="icon-btn" id="gridBtn" type="button" aria-label="スライド一覧" aria-pressed="false" title="一覧（G）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>
+        </button>
+        <a class="icon-btn" id="pdfBtn" href="TrillionBank_company_profile.pdf" download aria-label="PDFをダウンロード" title="PDFをダウンロード">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+        </a>
+        <button class="icon-btn" id="fsBtn" type="button" aria-label="全画面で表示" aria-pressed="false" title="全画面（F）">
+          <svg id="fsIconOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+          <svg id="fsIconOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3"/></svg>
+        </button>
+      </div>
+      <div class="grid-panel" id="gridPanel" role="dialog" aria-modal="true" aria-label="スライド一覧">
+        <div class="grid-head"><span>スライド一覧</span>
+          <button class="icon-btn" id="gridClose" type="button" aria-label="一覧を閉じる">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </div>
+    <p class="mobile-hint">スマートフォンは横向きにして、全画面ボタンで見ると読みやすくなります。</p>
+    <p class="visually-hidden" id="live" aria-live="polite"></p>
+    <noscript><style>.stage{display:none}.nav-btn,.bar{display:none}</style><div id="noscript-list"><!--__NOSCRIPT__--></div></noscript>
+  </section>
+
+  <section class="transcript" aria-labelledby="transcript-title">
+    <details>
+      <summary id="transcript-title">スライドの内容を文字で読む</summary>
+      <ol id="transcriptList"><!--__TRANSCRIPT__--></ol>
+    </details>
+  </section>
+</main>
+<footer class="page-foot">© Trillion Bank Inc.</footer>
+
+<script>
+(() => {
+  const SLIDES = /*__SLIDES__*/[];
+  const params = new URLSearchParams(location.search);
+  if (params.get("embed") === "1") document.body.classList.add("embed");
+  if (matchMedia("(hover: none)").matches) document.documentElement.classList.add("touch");
+
+  const $ = (id) => document.getElementById(id);
+  const viewer = $("viewer"), stage = $("stage"), grid = $("grid"), gridPanel = $("gridPanel");
+  const n = SLIDES.length;
+  $("total").textContent = n;
+
+  // スライド画像（近いものから順に読み込む）
+  const imgs = SLIDES.map((sl, i) => {
+    const img = document.createElement("img");
+    img.alt = `スライド${i + 1}：${sl.title}。${sl.alt}`;
+    img.decoding = "async";
+    img.dataset.src = sl.src;
+    img.draggable = false;
+    stage.appendChild(img);
+    return img;
+  });
+  const load = (i) => { const img = imgs[i]; if (img && !img.src) img.src = img.dataset.src; };
+
+  // 一覧と文字の内容
+  SLIDES.forEach((sl, i) => {
+    const b = document.createElement("button");
+    b.className = "thumb"; b.type = "button";
+    b.innerHTML = `<img src="${sl.thumb}" alt="" loading="lazy"><span>${String(i + 1).padStart(2, "0")}　${sl.title}</span>`;
+    b.addEventListener("click", () => { go(i); closeGrid(); });
+    grid.appendChild(b);
+  });
+
+  let cur = 0;
+  function go(i, { replace = false } = {}) {
+    i = Math.max(0, Math.min(n - 1, i));
+    imgs[cur].classList.remove("is-active");
+    cur = i;
+    load(i); load(i + 1); load(i - 1); load(i + 2);
+    imgs[i].classList.add("is-active");
+    $("cur").textContent = i + 1;
+    $("slideTitle").textContent = SLIDES[i].title;
+    $("progress").style.width = `${((i + 1) / n) * 100}%`;
+    $("prevBtn").disabled = $("prevOverlay").disabled = i === 0;
+    $("nextBtn").disabled = $("nextOverlay").disabled = i === n - 1;
+    grid.querySelectorAll(".thumb").forEach((t, k) => t.setAttribute("aria-current", k === i ? "true" : "false"));
+    $("live").textContent = `スライド ${i + 1} / ${n}：${SLIDES[i].title}`;
+    const hash = `#${i + 1}`;
+    if (location.hash !== hash) history.replaceState(null, "", hash); // 履歴を増やさない（埋め込み時に親ページの「戻る」を邪魔しない）
+  }
+  const next = () => go(cur + 1), prev = () => go(cur - 1);
+
+  $("prevBtn").addEventListener("click", prev); $("nextBtn").addEventListener("click", next);
+  $("prevOverlay").addEventListener("click", (e) => { e.stopPropagation(); prev(); });
+  $("nextOverlay").addEventListener("click", (e) => { e.stopPropagation(); next(); });
+
+  // スライドを押すと送る（右側で次へ、左側で前へ）
+  stage.addEventListener("click", (e) => {
+    if (swiped) return;
+    const r = stage.getBoundingClientRect();
+    (e.clientX - r.left) < r.width * 0.35 ? prev() : next();
+  });
+
+  // スワイプ
+  let sx = 0, sy = 0, swiped = false;
+  stage.addEventListener("pointerdown", (e) => { sx = e.clientX; sy = e.clientY; swiped = false; });
+  stage.addEventListener("pointerup", (e) => {
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) { swiped = true; dx < 0 ? next() : prev(); setTimeout(() => (swiped = false), 0); }
+  });
+
+  // 一覧
+  function openGrid() { gridPanel.classList.add("open"); $("gridBtn").setAttribute("aria-pressed", "true"); grid.children[cur]?.focus(); }
+  function closeGrid() { gridPanel.classList.remove("open"); $("gridBtn").setAttribute("aria-pressed", "false"); }
+  $("gridBtn").addEventListener("click", () => (gridPanel.classList.contains("open") ? closeGrid() : openGrid()));
+  $("gridClose").addEventListener("click", closeGrid);
+
+  // 全画面（使えない端末では画面いっぱいの表示に切り替える）
+  const canFs = !!(viewer.requestFullscreen || viewer.webkitRequestFullscreen);
+  const isFs = () => viewer.classList.contains("is-fs");
+  function setFsUI(on) {
+    viewer.classList.toggle("is-fs", on);
+    document.body.classList.toggle("fs-lock", on);
+    $("fsBtn").setAttribute("aria-pressed", on ? "true" : "false");
+    $("fsBtn").setAttribute("aria-label", on ? "全画面を終了" : "全画面で表示");
+    $("fsIconOn").hidden = on; $("fsIconOff").hidden = !on;
+    if (on) poke(); else viewer.classList.remove("idle");
+  }
+  async function toggleFs() {
+    if (!isFs()) {
+      setFsUI(true);
+      try { if (viewer.requestFullscreen) await viewer.requestFullscreen(); else if (viewer.webkitRequestFullscreen) viewer.webkitRequestFullscreen(); } catch (_) { /* 画面いっぱいの表示で続ける */ }
+    } else {
+      if (document.fullscreenElement || document.webkitFullscreenElement) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); }
+      setFsUI(false);
+    }
+  }
+  $("fsBtn").addEventListener("click", toggleFs);
+  const onFsChange = () => { const el = document.fullscreenElement || document.webkitFullscreenElement; if (!el && isFs() && canFs) setFsUI(false); };
+  document.addEventListener("fullscreenchange", onFsChange);
+  document.addEventListener("webkitfullscreenchange", onFsChange);
+
+  // 全画面中は、操作がないと操作ボタンを隠す
+  let idleTimer;
+  function poke() { viewer.classList.remove("idle"); clearTimeout(idleTimer); if (isFs()) idleTimer = setTimeout(() => viewer.classList.add("idle"), 2500); }
+  viewer.addEventListener("pointermove", poke);
+
+  // キーボード
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("input, textarea")) return;
+    const k = e.key;
+    if (gridPanel.classList.contains("open")) { if (k === "Escape") { closeGrid(); e.preventDefault(); } return; }
+    if (["ArrowRight", "PageDown", " "].includes(k)) { next(); e.preventDefault(); }
+    else if (["ArrowLeft", "PageUp"].includes(k)) { prev(); e.preventDefault(); }
+    else if (k === "Home") { go(0); e.preventDefault(); }
+    else if (k === "End") { go(n - 1); e.preventDefault(); }
+    else if (k === "f" || k === "F") { toggleFs(); }
+    else if (k === "g" || k === "G") { openGrid(); }
+    else if (k === "Escape" && isFs()) { toggleFs(); }
+    poke();
+  });
+
+  // URL の #番号 でページを開く
+  const fromHash = () => { const m = location.hash.match(/^#(\d+)$/); return m ? parseInt(m[1], 10) - 1 : 0; };
+  window.addEventListener("hashchange", () => { const i = fromHash(); if (i !== cur) go(i); });
+  go(fromHash(), { replace: true });
+})();
+</script>
+</body>
+</html>
